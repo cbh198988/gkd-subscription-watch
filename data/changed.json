@@ -1,45 +1,37 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "isFirstRun": false,
   "changed": true,
-  "newUnique": 11,
-  "newSources": [
-    {
-      "name": "362115815/GKD_subscription",
-      "fullName": "362115815/GKD_subscription",
-      "groups": 2074,
-      "unique": 1,
-      "score": 60
-    }
-  ],
+  "newUnique": 7,
+  "newSources": [],
   "droppedSources": [],
   "added": {
     "ganlin": 0,
+    "linarm": 16,
     "aoguai": 0,
-    "linarm": 29,
-    "gh_lin_arm_gkd_rules": 0,
+    "gh_mrlctate_gkd_mrlc": 0,
+    "gh_lin_arm_gkd_rules": 2,
     "gh_mengnianxiaoyao_gkd_subscription": 0,
     "gh_oklazeno_gkd_subscription": 0,
     "gh_aisouler_gkd_subscription": 0,
-    "gh_dear_ded_gkd_subscription": 22,
-    "gh_mrlctate_gkd_mrlc": 0,
-    "gh_362115815_gkd_subscription": 2072,
+    "gh_dear_ded_gkd_subscription": 11,
     "gh_yanmuq_muqi_gkd": 0,
+    "gh_362115815_gkd_subscription": 0,
     "gh_lenoreric_gk_lemon_d": 0,
     "gh_cjy0812_ling033_gkd_rules": 0
   },
   "removed": {
     "ganlin": 0,
+    "linarm": 11,
     "aoguai": 0,
-    "linarm": 14,
-    "gh_lin_arm_gkd_rules": 0,
+    "gh_mrlctate_gkd_mrlc": 0,
+    "gh_lin_arm_gkd_rules": 2,
     "gh_mengnianxiaoyao_gkd_subscription": 0,
     "gh_oklazeno_gkd_subscription": 0,
     "gh_aisouler_gkd_subscription": 0,
-    "gh_dear_ded_gkd_subscription": 7,
-    "gh_mrlctate_gkd_mrlc": 0,
-    "gh_362115815_gkd_subscription": 0,
+    "gh_dear_ded_gkd_subscription": 5,
     "gh_yanmuq_muqi_gkd": 0,
+    "gh_362115815_gkd_subscription": 0,
     "gh_lenoreric_gk_lemon_d": 0,
     "gh_cjy0812_ling033_gkd_rules": 0
   }
